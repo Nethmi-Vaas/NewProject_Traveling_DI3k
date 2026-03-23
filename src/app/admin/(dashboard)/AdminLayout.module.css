@@ -1,0 +1,140 @@
+.adminContainer {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.sidebar {
+  width: 260px;
+  background-color: var(--primary);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.logo {
+  padding: 24px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--surface);
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  padding: 16px 0;
+  flex: 1;
+}
+
+.navLink {
+  padding: 12px 24px;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.navLink:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--secondary);
+  padding-left: 28px;
+}
+
+.mainContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--background);
+  overflow-x: hidden;
+}
+
+.header {
+  height: 70px;
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  flex-shrink: 0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.headerLeft h2 {
+  font-size: 1.25rem;
+  color: var(--foreground);
+  font-weight: 600;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.iconButton {
+  font-size: 1.25rem;
+  color: var(--text-muted);
+  transition: color 0.2s;
+}
+
+.iconButton:hover {
+  color: var(--primary);
+}
+
+.userProfile {
+  font-weight: 500;
+  color: var(--foreground);
+}
+
+.logoutBtn {
+  font-size: 0.9rem;
+  color: var(--danger);
+  transition: opacity 0.2s;
+}
+
+.logoutBtn:hover {
+  opacity: 0.8;
+}
+
+.pageContent {
+  padding: 32px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+@media (max-width: 768px) {
+  .adminContainer {
+    flex-direction: column;
+  }
+  
+  .sidebar {
+    width: 100%;
+    height: auto;
+  }
+  
+  .nav {
+    flex-direction: row;
+    overflow-x: auto;
+    padding: 0;
+  }
+  
+  .navLink {
+    padding: 16px;
+    white-space: nowrap;
+  }
+  
+  .navLink:hover {
+    padding-left: 16px;
+  }
+  
+  .header {
+    padding: 0 16px;
+  }
+  
+  .pageContent {
+    padding: 16px;
+  }
+}
